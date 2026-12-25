@@ -31,6 +31,7 @@
 ## 致谢
 
 本项目基于 [parag/macextend](https://github.com/parag/macextend)（MIT License，Copyright © 2026 Parag Arora）二次开发，原版权声明与许可条款见 [LICENSE](LICENSE)。
+
 # NotAMac
 
 把 Android 平板/手机变成 Mac 的镜像屏或扩展屏（USB 连接，支持触摸回传）。
