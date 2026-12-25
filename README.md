@@ -2,7 +2,7 @@
 
 把 Android 平板/手机变成 Mac 的镜像屏或扩展屏（USB 连接，支持触摸回传）。
 
-@：LZY
+@Vam-lzy
 
 ## 功能
 
