@@ -1,8 +1,8 @@
 # NotAMac
 
-![NotAMac Logo](assets/logo.svg)
+![NotAMac Logo](assets/app-icon.jpg)
 
-![NotAMac 功能示意图](assets/overview.svg)
+![NotAMac 应用界面](assets/app-interface.jpg)
 
 把 Android 平板/手机变成 Mac 的镜像屏或扩展屏（USB 连接，支持触摸回传）。
 
